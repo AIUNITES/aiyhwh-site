@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VP15KRLV6P"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VP15KRLV6P');</script>
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4573596965267859" crossorigin="anonymous"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passage Explorer — Hebrew &amp; Greek Words Behind Famous Bible Verses | AI YHWH</title>
+  <meta name="description" content="Genesis 1, Exodus 3, 6, 20 and 34, Psalm 23, Micah 6:8 and John 1 side by side in the King James Version and plain English. Tap key words to see the Hebrew or Greek, the Strong's number, and how translations differ.">
+  <meta name="keywords" content="Psalm 23 Hebrew meaning, Genesis 1 Hebrew, I AM THAT I AM meaning, hesed meaning, John 1 logos, Bible translation differences, Strong's concordance">
+  <meta name="author" content="AIUNITES">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aiyhwh.com/passages.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aiyhwh.com/passages.html">
+  <meta property="og:title" content="Passage Explorer — The Words Behind Famous Bible Verses">
+  <meta property="og:description" content="Tap a word to see the Hebrew or Greek, its range of meaning, and how translators chose.">
+  <meta property="og:image" content="https://aiunites.github.io/aiyhwh-site/images/og-image.png">
+  <meta property="og:site_name" content="AI YHWH">
+  <meta name="theme-color" content="#7c3aed">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✝️</text></svg>">
+
+  <style>
+    .px-hero { padding: 7rem 0 1.5rem; text-align: center; background: radial-gradient(ellipse at 50% 0%, rgba(124,58,237,.18) 0%, transparent 65%); }
+    .px-hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin-bottom: .75rem; }
+    .px-hero p { color: rgba(255,255,255,.65); font-size: 1.1rem; max-width: 640px; margin: 0 auto; }
+    .px-tabs { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin: 1.75rem 0 2rem; }
+    .px-tabs button { padding: 7px 16px; border-radius: 20px; border: 1px solid rgba(255,255,255,.15); background: transparent; color: rgba(255,255,255,.65); font: 500 .82rem 'Inter', sans-serif; cursor: pointer; transition: all .2s; }
+    .px-tabs button:hover { border-color: rgba(124,58,237,.6); color: #c4b5fd; }
+    .px-tabs button.active { background: rgba(124,58,237,.22); border-color: #7c3aed; color: #e9d5ff; }
+    .px-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 2rem; align-items: start; padding-bottom: 4rem; }
+    .px-title { font-size: 1.9rem; }
+    .px-ref { font: 600 .8rem 'Inter', sans-serif; color: #a78bfa; letter-spacing: .06em; text-transform: uppercase; }
+    .px-intro { color: var(--gray); font-size: 1.05rem; margin: .25rem 0 1.25rem; }
+    .px-colhead { display: grid; grid-template-columns: 2.2rem 1fr 1fr; gap: 1rem; font: 600 .72rem 'Inter', sans-serif; color: rgba(255,255,255,.45); text-transform: uppercase; letter-spacing: .06em; padding-bottom: .5rem; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .px-verse { display: grid; grid-template-columns: 2.2rem 1fr 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: 1.15rem; }
+    .px-n { font: 600 .8rem 'Inter', sans-serif; color: #a78bfa; padding-top: .3rem; }
+    .px-plain { color: rgba(255,255,255,.78); }
+    .px-label { display: none; font: 600 .68rem 'Inter', sans-serif; color: rgba(255,255,255,.4); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .15rem; }
+    .px-word { background: rgba(124,58,237,.18); border: none; border-bottom: 2px solid #8b5cf6; color: #f5f3ff; font: inherit; padding: 0 .15em; border-radius: 3px; cursor: pointer; }
+    .px-word:hover, .px-word:focus-visible { background: rgba(124,58,237,.38); outline: none; }
+    .px-word.on { background: #7c3aed; }
+    .px-panel { position: sticky; top: 110px; background: var(--dark-light); border: 1px solid rgba(124,58,237,.25); border-radius: 16px; padding: 1.5rem; }
+    .px-panel .hint { color: var(--gray); font-family: 'Inter', sans-serif; font-size: .9rem; }
+    .px-orig { font-family: 'Noto Serif Hebrew', 'Crimson Pro', serif; font-size: 2rem; line-height: 1.3; color: #fff; }
+    .px-tr { font-style: italic; color: #c4b5fd; font-size: 1.15rem; }
+    .px-meta { font: .78rem 'Inter', sans-serif; color: rgba(255,255,255,.5); margin: .25rem 0 1rem; }
+    .px-panel h4 { font: 600 .72rem 'Inter', sans-serif; text-transform: uppercase; letter-spacing: .06em; color: rgba(255,255,255,.5); margin: 1rem 0 .4rem; }
+    .px-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .px-chips span { background: rgba(255,255,255,.07); border-radius: 50px; padding: .15rem .7rem; font-size: .95rem; }
+    .px-choices { list-style: none; font-size: 1rem; }
+    .px-choices li { padding: .3rem 0; border-bottom: 1px dashed rgba(255,255,255,.08); }
+    .px-choices b { font: 600 .75rem 'Inter', sans-serif; color: #a78bfa; margin-right: .4rem; }
+    .px-note { color: rgba(255,255,255,.8); font-size: 1rem; }
+    .px-sources { max-width: 820px; margin: 0 auto 4rem; color: var(--gray); font-family: 'Inter', sans-serif; font-size: .85rem; line-height: 1.7; }
+    .px-diffs { list-style: none; margin: .75rem 0; }
+    .px-diffs li { padding: .7rem 0; border-bottom: 1px solid rgba(255,255,255,.07); color: rgba(255,255,255,.75); }
+    .px-diffs a { display: inline-block; min-width: 6.5rem; color: #a78bfa; font-weight: 600; }
+    .px-diffs b { display: block; color: #fff; font-family: 'Crimson Pro', serif; font-size: 1.15rem; font-weight: 600; }
+    .px-used { display: block; margin-top: .4rem; padding-left: .8rem; border-left: 2px solid rgba(124,58,237,.5); color: rgba(255,255,255,.6); }
+    .px-sources, .px-tabs { scroll-margin-top: 120px; }
+    .px-h3 { font-family: 'Crimson Pro', serif; color: #fff; font-size: 1.2rem; margin: 1.25rem 0 .4rem; }
+    .px-strong { color: #fff; }
+    .px-small { font-size: .78rem; color: rgba(255,255,255,.5); margin-top: 1rem; }
+    .px-small a { color: #a78bfa; }
+    .px-tablewrap { overflow-x: auto; margin: .5rem 0 1rem; }
+    .px-table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+    .px-table th { text-align: left; color: rgba(255,255,255,.5); font-weight: 600; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; padding: .4rem .5rem; border-bottom: 1px solid rgba(255,255,255,.12); }
+    .px-table td { padding: .45rem .5rem; border-bottom: 1px solid rgba(255,255,255,.06); color: rgba(255,255,255,.75); vertical-align: top; }
+    .px-table td:first-child { color: #fff; font-weight: 600; white-space: nowrap; }
+    .px-table .px-hl td { background: rgba(124,58,237,.15); }
+    .px-jump { text-align: center; font-family: 'Inter', sans-serif; font-size: .85rem; color: var(--gray); margin-top: 1rem; }
+    .px-jump a { color: #a78bfa; margin: 0 .4rem; }
+    .px-sources h2 { font-family: 'Crimson Pro', serif; color: #fff; font-size: 1.5rem; margin-bottom: .5rem; }
+    @media (max-width: 900px) {
+      .px-layout { grid-template-columns: 1fr; }
+      .px-panel { position: static; }
+      .px-colhead { display: none; }
+      .px-verse { grid-template-columns: 1.6rem 1fr; }
+      .px-verse .px-plain { grid-column: 2; }
+      .px-label { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <!-- AIUNITES Webring -->
+  <style>.aiunites-bar{position:fixed;top:0;left:0;right:0;z-index:1100;background:linear-gradient(90deg,#0a0a0f,#1a1a2e);border-bottom:1px solid rgba(99,102,241,.3);padding:8px 0;font-size:12px}.aiunites-bar-content{max-width:1400px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:12px;overflow-x:auto;scrollbar-width:none}.aiunites-bar-content::-webkit-scrollbar{display:none}.aiunites-bar a{color:rgba(255,255,255,.7);text-decoration:none;white-space:nowrap;transition:color .2s}.aiunites-bar a:hover{color:#fff}.aiunites-bar-brand{color:#6366f1!important;font-weight:600}.aiunites-bar-brand:hover{color:#818cf8!important}.aiunites-bar-active{color:#fff!important;text-decoration:underline;text-underline-offset:3px}.aiunites-bar-divider{color:rgba(255,255,255,.2)}.wb-arrow{display:none;position:fixed;top:0;width:36px;height:33px;align-items:center;justify-content:center;cursor:pointer;z-index:1102;border:none;padding:0;font-size:16px;line-height:1;color:rgba(255,255,255,.8);transition:color .2s,opacity .2s}.wb-arrow:hover{color:#fff}.wb-left{left:0;background:linear-gradient(90deg,#0d0d1a 55%,transparent)}.wb-right{right:0;background:linear-gradient(270deg,#0d0d1a 55%,transparent)}@media (hover:hover) and (pointer:fine){.wb-arrow{display:flex}}body{padding-top:38px!important}.nav,.site-nav,.main-nav,.landing-nav,.top-nav,nav[class*="nav"]{top:38px!important}</style>
+<button class="wb-arrow wb-left" id="wb-left" aria-label="Scroll webring left">&#8249;</button>
+<div class="aiunites-bar"><div class="aiunites-bar-content" id="wb-content"><a href="https://aiunites.github.io/inthisworld-site/" class="aiunites-bar-brand">&#9670; InThisWorld</a><span class="aiunites-bar-divider">|</span></div></div>
+<button class="wb-arrow wb-right" id="wb-right" aria-label="Scroll webring right">&#8250;</button>
+<script>(function(){var IS_LOCAL=location.protocol==='file:'||location.hostname==='localhost'||location.hostname==='127.0.0.1';var BASE=IS_LOCAL?'/':'https://aiunites.github.io/';var JSON_URL=IS_LOCAL?'/aiunites-site/data/webring-gen.json':'https://aiunites.com/data/webring-gen.json';var c=document.getElementById('wb-content'),l=document.getElementById('wb-left'),r=document.getElementById('wb-right');function buildBar(sites){sites.forEach(function(s){var a=document.createElement('a');a.href=(IS_LOCAL?BASE+s.repo+'/index.html':BASE+s.repo+'/');a.textContent=s.name;if(location.pathname.indexOf(s.repo)!==-1)a.className='aiunites-bar-active';c.appendChild(a);});setupArrows();}function setupArrows(){if(!c||!l||!r)return;function upd(){var atL=c.scrollLeft<8,atR=c.scrollLeft>=c.scrollWidth-c.clientWidth-8;l.style.opacity=atL?'0':'1';l.style.pointerEvents=atL?'none':'auto';r.style.opacity=atR?'0':'1';r.style.pointerEvents=atR?'none':'auto';}l.onclick=function(){c.scrollBy({left:-220,behavior:'smooth'});};r.onclick=function(){c.scrollBy({left:220,behavior:'smooth'});};c.addEventListener('scroll',upd,{passive:true});upd();}var FB=[{name:'AIZines',repo:'aizines-app'},{name:'🎤 VoiceStry',repo:'voicestry-site'},{name:'🌌 COSMOS',repo:'cosmostheopera-site'},{name:'Gameatica',repo:'gameatica-site'},{name:'VideoBate',repo:'videobate-site'},{name:'Redomy',repo:'redomy-demo'},{name:'FurnishThings',repo:'furnishthings-site'},{name:'AI YHWH',repo:'aiyhwh-site'},{name:'Cloudsion',repo:'cloudsion-site'}];fetch(JSON_URL).then(function(r){return r.json();}).then(buildBar).catch(function(){buildBar(FB);});})()</script>
+
+  <nav class="nav">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">✝️ AI<span>YHWH</span></a>
+      <div class="nav-links" id="ay-nav">
+        <a href="passages.html" style="opacity:1">Passages</a>
+        <a href="index.html#features">How It Works</a>
+        <a href="qa.html">Q&amp;A</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact" class="btn btn-primary">Contact Us</a>
+      </div>
+      <button class="nav-hamburger" id="ay-hbg" aria-label="Menu" onclick="this.classList.toggle('open');document.getElementById('ay-nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="px-hero">
+    <div class="container">
+      <span class="badge">Passage Explorer</span>
+      <h1>The Words Behind <span class="gradient-text">Famous Verses</span></h1>
+      <p>King James text on the left, plain English on the right. Tap a highlighted word to see the Hebrew or Greek, everything it can mean, and how translations differ.</p>
+      <p class="px-jump">Also on this page: <a href="#differences">Which differences matter</a> · <a href="#name-world">The Name in Its World</a> · <a href="#sources">Sources</a></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="px-tabs" id="px-tabs" role="tablist" aria-label="Choose a passage"></div>
+    <div class="px-layout">
+      <section id="px-passage" aria-live="polite"></section>
+      <aside class="px-panel" id="px-panel" aria-live="polite">
+        <p class="hint">Tap any <span class="px-word" style="cursor:default">highlighted word</span> in the passage to see the original Hebrew or Greek here.</p>
+      </aside>
+    </div>
+
+    <section class="px-sources" id="differences">
+      <h2>Do the differences change anything?</h2>
+      <p>Mostly they change the picture, not the teaching: “long of nose” and “slow to anger” say the same thing. A few change what readers take from the verse. These four matter most:</p>
+      <ul class="px-diffs">
+        <li><a href="#john-1:theos">John 1:1</a> <b>“the Word was God” or “the Word was a god”</b> This is the main dividing line between mainstream Christianity and Jehovah's Witnesses on who Jesus is.<span class="px-used"><em>How it has been used:</em> the same question split the church in the 4th century, when Arius taught that the Son was a created being and the Council of Nicaea (325) answered that he is “of one substance with the Father.” The Jehovah's Witnesses' New World Translation (New Testament, 1950) prints “a god,” in line with their teaching that Jesus is God's first creation.</span></li>
+        <li><a href="#genesis-1:reshit">Genesis 1:1</a> <b>“In the beginning God created” or “When God began to create”</b> The first reads naturally as creation from nothing; the second leaves room for material that was already there.<span class="px-used"><em>How it has been used:</em> early Christian writers such as Theophilus of Antioch and Irenaeus (2nd century) read the verse as creation from nothing, which became standard Christian teaching. The medieval Jewish commentator Rashi argued that the grammar reads “when God began to create,” and modern Jewish (JPS) and some Christian (NRSV) translations follow that.</span></li>
+        <li><a href="#psalm-23:orek">Psalm 23:6</a> <b>“for ever” or “for length of days”</b> The first sounds like eternal life; the Hebrew speaks of a long life.<span class="px-used"><em>How it has been used:</em> in the King James and Book of Common Prayer wording, Psalm 23 became a fixture of English-language funerals, where “for ever” is heard as a promise of life after death. Translations that keep “my whole life long” shift it toward comfort in this life.</span></li>
+        <li><a href="#exodus-3:ehyeh">Exodus 3:14</a> <b>“I AM” or “I will be (with you)”</b> The first is a statement about God's being; the second a promise to stay with Moses.<span class="px-used"><em>How it has been used:</em> the Greek Septuagint rendered it “I am the one who is,” and theologians from Augustine to Thomas Aquinas built on that to describe God as being itself. Christians also connect it with Jesus' words “before Abraham was, I am” (John 8:58). Martin Buber and Franz Rosenzweig's German Bible took the other road and rendered it as God promising to be there, present with his people.</span></li>
+      </ul>
+      <p>Tap a reference to open the word study.</p>
+    </section>
+
+    <section class="px-sources" id="name-world">
+      <h2>The Name in Its World</h2>
+      <p>Every people in the ancient Near East had named gods, so Moses asking “What is your name?” (Exodus 3:13) was a natural question. Here is what we know about Israel's name for God, and how it compares with its neighbors' gods.</p>
+
+      <h3 class="px-h3">The name</h3>
+      <p><b class="px-strong">YHWH</b>, four Hebrew letters (יהוה, yod-he-vav-he), often called the Tetragrammaton, Greek for “four letters.” Hebrew was written without vowels, and the name later stopped being spoken, so its sound was lost. Scholars reconstruct it as <b class="px-strong">Yahweh</b>, mainly from Greek spellings recorded by early Christian writers (Clement of Alexandria's <i>Iaoue</i>, Theodoret's <i>Iabe</i>) and from the short forms Yah and Yahu. “Jehovah” is a later blend of YHWH's consonants with the vowels of <i>Adonai</i>, “Lord.”</p>
+      <p><b class="px-strong">What it means</b> is uncertain. The name looks like a verb, not a noun. The main proposals are “he is” or “he will be,” from <i>hayah</i>, “to be,” which is how Exodus 3:14 plays on it; “he causes to be,” meaning the Creator (W. F. Albright, Frank Moore Cross and David Noel Freedman); and “he blows,” which would fit a storm god (Karel van der Toorn).</p>
+
+      <h3 class="px-h3">The name outside the Bible</h3>
+      <ul class="px-diffs">
+        <li><a>c. 1370 BC</a> <b>Egyptian temple at Soleb (Sudan)</b> A list of Pharaoh Amenhotep III's enemies names a “land of the Shasu of Yhw,” the nomads south of Canaan, and later copies repeat it. Yhw may be only a place name here, but if it matches YHWH it is the oldest trace of the name. It is one reason many scholars place the god's origins in the south, near Edom and Midian, where Moses was living at the burning bush.</li>
+        <li><a>c. 840 BC</a> <b>The Mesha Stele (Moab)</b> King Mesha credits his god Chemosh with victory over Israel and says he took “the vessels of YHWH” and dragged them before Chemosh. It is the earliest certain mention of YHWH outside the Bible, beside a rival god's name.</li>
+        <li><a>c. 800 BC</a> <b>Kuntillet Ajrud (Sinai)</b> Travelers' inscriptions bless people “by YHWH of Samaria and his asherah” and by “YHWH of Teman.” Scholars still debate whether “asherah” here is a goddess paired with YHWH or a sacred pole or tree used in worship.</li>
+        <li><a>400s BC</a> <b>Elephantine (Egypt)</b> Papyri from a garrison of Jewish soldiers describe their temple to “Yahu.” One oath also names “Anat-Yahu,” a sign that not every community worshipped YHWH alone.</li>
+        <li><a>Second Temple era</a> <b>Saying “Adonai” instead</b> Over several centuries, and unevenly, Jews came to avoid saying the name and read <i>Adonai</i>, “Lord,” in its place. Greek translations rendered it <i>Kyrios</i>, “Lord,” which runs down to “the LORD” in English Bibles.</li>
+      </ul>
+
+      <h3 class="px-h3">How it compares</h3>
+      <p>Most gods of the time were named for a force of nature, a role, or a place:</p>
+      <div class="px-tablewrap"><table class="px-table">
+        <thead><tr><th>God</th><th>People</th><th>What the name means</th></tr></thead>
+        <tbody>
+          <tr><td>El</td><td>Canaanites</td><td>“God,” “mighty one”: a general word, also the name of the head god</td></tr>
+          <tr><td>Baal</td><td>Canaanites</td><td>“Lord,” “owner”: a title, used most often for the storm god Hadad</td></tr>
+          <tr><td>Hadad</td><td>Arameans, Canaanites</td><td>probably “thunderer”</td></tr>
+          <tr><td>Shamash</td><td>Babylonians, Assyrians</td><td>“Sun”</td></tr>
+          <tr><td>Ra</td><td>Egyptians</td><td>“Sun”</td></tr>
+          <tr><td>Amun</td><td>Egyptians</td><td>“the hidden one”: tied to no single part of nature</td></tr>
+          <tr><td>Milkom</td><td>Ammonites</td><td>from <i>melek</i>, “king”</td></tr>
+          <tr><td>Ashur</td><td>Assyrians</td><td>the same name as the god's city</td></tr>
+          <tr><td>Marduk</td><td>Babylonians</td><td>probably “bull calf of the sun god” (debated)</td></tr>
+          <tr><td>Chemosh</td><td>Moabites</td><td>unknown; “conqueror” and “awesome one” have been proposed</td></tr>
+          <tr class="px-hl"><td>YHWH</td><td>Israel</td><td>probably a verb: “he is,” “he causes to be,” or “he blows” (debated)</td></tr>
+        </tbody>
+      </table></div>
+      <p>If the “to be” reading is right, YHWH stands out: not the sun, the storm or a king, and not tied to a city, but a statement about existing and being present. The nearest parallel is Egypt's Amun, “the hidden one.” Israel also used the shared words of the region: <i>El</i> and <i>Elohim</i> for God, and <i>Adonai</i> for Lord, much like the title Baal. What became truly unusual came later: treating the name as too holy to say, and claiming that YHWH was not one nation's god among many, but the only God.</p>
+      <p class="px-small">Sources consulted: <a href="https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/" target="_blank" rel="noopener">Livius, The Stela of Mesha</a>; Titus Kennedy, <a href="https://escholarship.org/uc/item/07x6659z" target="_blank" rel="noopener">“The Land of the Shasu of Yhwh at Soleb”</a> (Dotawo 6, 2019); <a href="https://library.biblicalarchaeology.org/?p=71483" target="_blank" rel="noopener">Biblical Archaeology Society on Kuntillet Ajrud</a>; Anthony Meyer, <a href="https://macsphere.mcmaster.ca/handle/11375/22823" target="_blank" rel="noopener">The Divine Name in Second Temple Judaism</a> (McMaster, 2017); <a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jehovah" target="_blank" rel="noopener">Encyclopædia Britannica (1911), “Jehovah”</a>; <a href="https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/index.html" target="_blank" rel="noopener">ORACC, Ancient Mesopotamian Gods: Marduk</a>; <a href="https://www.jewishencyclopedia.com/articles/4296-chemosh" target="_blank" rel="noopener">Jewish Encyclopedia, Chemosh</a>.</p>
+    </section>
+
+    <section class="px-sources" id="sources">
+      <h2>Sources and how this page was made</h2>
+      <p>The left column is the King James Version (1611 text in its standard modern spelling), which is in the public domain in the United States. Word numbers come from Strong's Hebrew and Greek dictionaries, also public domain. The plain-English column was written with AI assistance for this site and checked against the word meanings shown in the side panel; it is a reading aid, not a formal translation. Other translations (NRSV, NIV, JPS 1985, ASV, Jerusalem Bible, Moffatt, New World Translation) are quoted only in a few words each, to show where they differ.</p>
+      <p>Found a mistake? <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQUi49AdTBRjetz5MDFQgMIkm9-vOMb_ARKwYEz41j_Nfiwg/viewform?usp=pp_url&amp;entry.2053726945=AI+YHWH+Correction" target="_blank" rel="noopener" style="color:#a78bfa">Tell us</a> and we'll correct it.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo">✝️ AI<span>YHWH</span></span>
+          <p>Scripture with the original words in view</p>
+        </div>
+        <div class="footer-links">
+          <a href="passages.html">Passages</a>
+          <a href="qa.html">Q&amp;A</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AI YHWH. A product of <a href="https://aiunites.github.io/aiunites-site">AIUNITES</a></p>
+        <p class="footer-acquire">The aiyhwh.com domain and this site are available for acquisition. <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQUi49AdTBRjetz5MDFQgMIkm9-vOMb_ARKwYEz41j_Nfiwg/viewform?usp=pp_url&amp;entry.2053726945=AI+YHWH+Domain+Inquiry" target="_blank" rel="noopener">Make an inquiry</a></p>
+        <div class="footer-legal" style="margin-top:8px;">
+          <a href="https://aiunites.github.io/aiunites-site/legal.html#privacy" style="color:rgba(255,255,255,0.5);margin:0 8px;">Privacy Policy</a>
+          <a href="https://aiunites.github.io/aiunites-site/legal.html#terms" style="color:rgba(255,255,255,0.5);margin:0 8px;">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/passages-data.js?v=2"></script>
+  <script>
+  (function () {
+    var P = window.AY_PASSAGES, W = window.AY_WORDS;
+    var tabs = document.getElementById('px-tabs');
+    var box = document.getElementById('px-passage');
+    var panel = document.getElementById('px-panel');
+
+    function esc(s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    function markup(text) {
+      return esc(text).replace(/\{(\w+):([^}]+)\}/g, function (m, key, shown) {
+        if (!W[key]) return shown;
+        return '<button type="button" class="px-word" data-w="' + key + '" aria-label="Word study: ' + shown + '">' + shown + '</button>';
+      });
+    }
+    function showWord(key, btn, quiet) {
+      var w = W[key]; if (!w) return;
+      box.querySelectorAll('.px-word.on').forEach(function (b) { b.classList.remove('on'); });
+      if (btn) btn.classList.add('on');
+      var dir = w.lang === 'Hebrew' ? ' dir="rtl" lang="he"' : ' lang="grc"';
+      var h = '<div class="px-orig"' + dir + '>' + esc(w.orig) + '</div>' +
+        '<div class="px-tr">' + esc(w.translit) + '</div>' +
+        '<div class="px-meta">' + esc(w.lang) + ' &middot; Strong\'s ' + esc(w.strongs) + ' &middot; KJV: &ldquo;' + esc(w.gloss) + '&rdquo;</div>' +
+        '<h4>Range of meaning</h4><div class="px-chips">' + w.meanings.map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>';
+      if (w.choices && w.choices.length) {
+        h += '<h4>How translations render it</h4><ul class="px-choices">' +
+          w.choices.map(function (c) { return '<li><b>' + esc(c[0]) + '</b>' + esc(c[1]) + '</li>'; }).join('') + '</ul>';
+      }
+      h += '<h4>Why it matters</h4><p class="px-note">' + esc(w.note) + '</p>';
+      panel.innerHTML = h;
+      if (!quiet && window.innerWidth <= 900) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function show(hash) {
+      var parts = (hash || '').split(':'), id = parts[0], wordKey = parts[1];
+      var p = P.filter(function (x) { return x.id === id; })[0];
+      if (!p) { if (box.innerHTML) return; p = P[0]; if (id) setTimeout(function () { var t = document.getElementById(id); if (t) t.scrollIntoView(); }, 0); }
+      tabs.querySelectorAll('button').forEach(function (b) {
+        var on = b.dataset.id === p.id; b.classList.toggle('active', on); b.setAttribute('aria-selected', on);
+      });
+      var h = '<div class="px-ref">' + esc(p.ref) + '</div><h2 class="px-title">' + esc(p.title) + '</h2>' +
+        '<p class="px-intro">' + esc(p.intro) + '</p>' +
+        '<div class="px-colhead"><span></span><span>King James Version</span><span>Plain English (AI-assisted)</span></div>';
+      p.verses.forEach(function (v) {
+        h += '<div class="px-verse"><span class="px-n">' + v.n + '</span>' +
+          '<div class="px-kjv"><span class="px-label">KJV</span>' + markup(v.kjv) + '</div>' +
+          '<div class="px-plain"><span class="px-label">Plain English</span>' + esc(v.plain) + '</div></div>';
+      });
+      box.innerHTML = h;
+      var first = box.querySelector('.px-word');
+      var pick = wordKey && box.querySelector('.px-word[data-w="' + wordKey + '"]');
+      if (pick) { showWord(wordKey, pick, true); document.querySelector('.px-tabs').scrollIntoView({ behavior: 'smooth' }); }
+      else if (first) showWord(first.dataset.w, first, true);
+      document.title = p.ref + ' — Passage Explorer | AI YHWH';
+    }
+    P.forEach(function (p) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.dataset.id = p.id; b.textContent = p.ref; b.setAttribute('role', 'tab');
+      b.onclick = function () { history.replaceState(null, '', '#' + p.id); show(p.id); };
+      tabs.appendChild(b);
+    });
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('.px-word'); if (b) showWord(b.dataset.w, b);
+    });
+    window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
+    show(location.hash.slice(1));
+  })();
+  </script>
+
+  <style>.help-fab{position:fixed;bottom:24px;right:24px;width:auto;padding:0 16px;height:48px;background:linear-gradient(135deg,#ff3366,#ff6b35);border-radius:24px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#fff;text-decoration:none;box-shadow:0 4px 20px rgba(255,51,102,0.4);transition:all 0.3s;z-index:9999;}.help-fab:hover{transform:scale(1.05);box-shadow:0 6px 30px rgba(255,51,102,0.5);}</style>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQUi49AdTBRjetz5MDFQgMIkm9-vOMb_ARKwYEz41j_Nfiwg/viewform?usp=pp_url&entry.2053726945=AI+YHWH" target="_blank" class="help-fab">💬 Help / Feedback</a>
+</body>
+</html>
