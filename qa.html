@@ -854,8 +854,9 @@
       setTimeout(() => { btn.textContent = 'Submit'; btn.style.background = ''; }, 3000);
     });
 
-    // Auto-open first question
-    document.querySelector('.qa-question').click();
+    // Auto-open first question, without scrolling to it
+    document.querySelector('.qa-question').classList.add('open');
+    document.querySelector('.qa-question').nextElementSibling.classList.add('open');
   </script>
 
 </body>
